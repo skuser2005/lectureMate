@@ -1,0 +1,24 @@
+# 🎓 LectureMate – Smart Lecture Companion
+
+An AI-powered web app that converts lecture content into:
+- 📚 Smart Notes
+- ⚡ Summaries
+- ❓ Exam Questions
+- 🧠 Key Concepts
+
+## 🚀 Features
+- Lecture summarization
+- Dashboard analytics
+- AI chatbot (coming soon)
+- Modern UI with animations
+
+## 🛠 Tech Stack
+- Next.js
+- Tailwind CSS
+- Framer Motion
+
+## 📦 Installation
+
+```bash
+npm install
+npm run dev
